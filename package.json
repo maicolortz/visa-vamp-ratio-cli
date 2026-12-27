@@ -1,0 +1,35 @@
+{
+  "name": "visa-vamp-ratio-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI for monitoring Visa Acquirer Monitoring Program (VAMP) combined TC40 fraud + TC15 dispute ratios against the 1.50% excessive threshold.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "visa-vamp-ratio-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "visa",
+    "vamp",
+    "chargebacks",
+    "tc40",
+    "tc15",
+    "payments",
+    "risk-monitoring",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/visa-vamp-monitor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/visa-vamp-ratio-cli.git"
+  },
+  "dependencies": {}
+}

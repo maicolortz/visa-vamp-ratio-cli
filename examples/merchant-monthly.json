@@ -1,0 +1,13 @@
+{
+  "merchantName": "BrightLeaf Direct Commerce",
+  "period": "2026-11",
+  "settledTc05Count": 14800,
+  "tc40FraudCount": 112,
+  "tc15DisputeCount": 86,
+  "ce30ExcludedCount": 14,
+  "rdrResolvedExcludedCount": 9,
+  "enumerationAttackCount": 32,
+  "merchantThresholdPct": 1.5,
+  "earlyWarningPct": 1.1,
+  "avgDisputeFeeUsd": 15
+}
